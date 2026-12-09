@@ -1,0 +1,93 @@
+[build]
+  publish = "public"
+  command = "npm run build"
+[build.environment]
+  NODE_VERSION = "22"
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-store"
+
+[[redirects]]
+  from = "/subscribePeriod/phyartpaper"
+  to = "/docs.html"
+  status = 200
+
+[[redirects]]
+  from = "/subscribePeriod/openapi.json"
+  to = "/openapi.json"
+  status = 200
+
+[[redirects]]
+  from = "/docs"
+  to = "/subscribePeriod/phyartpaper"
+  status = 301
+
+[[redirects]]
+  from = "/config"
+  to = "/.netlify/functions/config"
+  status = 200
+
+[[redirects]]
+  from = "/admin/me"
+  to = "/.netlify/functions/admin-me"
+  status = 200
+
+[[redirects]]
+  from = "/admin/enrollment"
+  to = "/.netlify/functions/admin-enrollment"
+  status = 200
+
+[[redirects]]
+  from = "/catalog"
+  to = "/.netlify/functions/catalog"
+  status = 200
+
+[[redirects]]
+  from = "/quote"
+  to = "/.netlify/functions/quote"
+  status = 200
+
+[[redirects]]
+  from = "/health"
+  to = "/.netlify/functions/health"
+  status = 200
+
+[[redirects]]
+  from = "/subscribePeriod"
+  to = "/.netlify/functions/subscribe-period"
+  status = 200
+
+[[redirects]]
+  from = "/additionalProduct"
+  to = "/.netlify/functions/additional-product"
+  status = 200
+
+[[redirects]]
+  from = "/additionalProduct/selectionMode"
+  to = "/.netlify/functions/additional-product-mode"
+  status = 200
+
+[[redirects]]
+  from = "/subscribePeriod/:mm"
+  to = "/.netlify/functions/subscribe-period-item/:mm"
+  status = 200
+
+[[redirects]]
+  from = "/additionalProduct/:product_id"
+  to = "/.netlify/functions/additional-product-item/:product_id"
+  status = 200
+
+[[headers]]
+  for = "/openapi.json"
+  [headers.values]
+    Cache-Control = "no-cache"

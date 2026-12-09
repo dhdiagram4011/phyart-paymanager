@@ -1,0 +1,14 @@
+{
+  "name": "phyart-paymanager-netlify",
+  "version": "2026.12.9-3",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test node-tests/*.test.mjs",
+    "build": "node scripts/verify-build.js && npm test",
+    "dev": "netlify dev"
+  }
+}

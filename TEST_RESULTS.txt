@@ -1,0 +1,5 @@
+PHYART PAYMANAGER v2026.12.09.3
+Node.js v22.16.0 / Python FastAPI 0.128.2 / Pydantic 2.13.5
+npm run build: PASS (required files, OpenAPI paths, rewrites; 7 mocked test groups)
+python -m unittest discover -s tests -v: PASS (5 mocked tests)
+No live Netlify deploy, live Supabase, browser Passkey or payment verification.
